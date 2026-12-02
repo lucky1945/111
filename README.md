@@ -1,7 +1,9 @@
 [wrt nas](https://www.youtube.com/@wuke/videos)   
-
-https://www.youtube.com/@%E6%9F%90%E5%A4%A9%E7%9A%84%E6%B8%B8%E6%88%8F%E5%B0%8F%E5%B1%8B-c231
-
+[林亦LYi](https://www.youtube.com/@lyi/videos)
+[某天的游戏小屋](https://www.youtube.com/@%E6%9F%90%E5%A4%A9%E7%9A%84%E6%B8%B8%E6%88%8F%E5%B0%8F%E5%B1%8B-c231)
+[来自学校的工程师](https://www.youtube.com/@lookshell/videos)
+[爱分享的老李](https://www.youtube.com/@lili-on1jc/videos)
+music[Proximity](https://www.youtube.com/@Proximity/videos)
 
 
 
